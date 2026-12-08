@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07",
+ "at": "2026-12-08",
  "items": [
   {
    "id": "kilometerregistratie-voor-middelgrote-bedrijven-afgeschaft",
@@ -367,7 +367,7 @@
    "d": "2027-01-01",
    "dn": "nog niet bekend",
    "ph": "vast",
-   "mod": "2026-10-27",
+   "mod": "2026-12-08",
    "hash": "tfgtlk"
   },
   {
@@ -434,15 +434,6 @@
    "hash": "2y1dc8"
   },
   {
-   "id": "uitzendbureaus-moeten-arbeidsmigranten-helpen-bij-brp-registratie",
-   "t": "Uitzendbureaus moeten arbeidsmigranten helpen bij BRP-registratie",
-   "d": "2027-01-01",
-   "dn": "nog niet bekend",
-   "ph": "vast",
-   "mod": "2026-09-30",
-   "hash": "xxi19w"
-  },
-  {
    "id": "vapes-en-sigaren-krijgen-neutrale-verpakking",
    "t": "Vapes en sigaren krijgen neutrale verpakking",
    "d": "2027-01-01",
@@ -495,6 +486,15 @@
    "ph": "vast",
    "mod": "2026-10-20",
    "hash": "ylv0i"
+  },
+  {
+   "id": "uitzendbureaus-moeten-arbeidsmigranten-helpen-bij-brp-registratie",
+   "t": "Uitzendbureaus moeten arbeidsmigranten helpen bij BRP-registratie",
+   "d": "2027-04-01",
+   "dn": "nog niet bekend",
+   "ph": "vast",
+   "mod": "2026-12-08",
+   "hash": "6kyp6f"
   },
   {
    "id": "apparaten-moeten-voldoen-aan-strengere-eisen-standby-verbruik",
@@ -762,9 +762,9 @@
    "t": "Ernstige misstanden op de werkvloer worden strafbaar",
    "d": null,
    "dn": "nog niet bekend",
-   "ph": "plan",
-   "mod": "2026-09-08",
-   "hash": "hgq9sz"
+   "ph": "vast",
+   "mod": "2026-12-08",
+   "hash": "475dx0"
   },
   {
    "id": "faillissement-voorbereiden-wordt-makkelijker",
@@ -988,7 +988,7 @@
    "d": null,
    "dn": "maart 2027",
    "ph": "vast",
-   "mod": "2026-11-30",
+   "mod": "2026-12-08",
    "hash": "13t8brf"
   },
   {
