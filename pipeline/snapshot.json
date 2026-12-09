@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08",
+ "at": "2026-12-09",
  "items": [
   {
    "id": "kilometerregistratie-voor-middelgrote-bedrijven-afgeschaft",
@@ -213,9 +213,9 @@
    "t": "Meer partijen aansprakelijk voor gebrekkige producten",
    "d": "2026-12-09",
    "dn": "nog niet bekend",
-   "ph": "vast",
-   "mod": "2026-11-12",
-   "hash": "jddsl8"
+   "ph": "ingegaan",
+   "mod": "2026-12-09",
+   "hash": "8k4zv5"
   },
   {
    "id": "door-eudr-alleen-nog-import-van-ontbossingsvrije-producten",
@@ -470,6 +470,15 @@
    "hash": "1y4lp5w"
   },
   {
+   "id": "wettelijk-minimumloon-gaat-omhoog-op-1-januari-2027",
+   "t": "Wettelijk minimumloon gaat omhoog op 1 januari 2027",
+   "d": "2027-01-01",
+   "dn": "",
+   "ph": "vast",
+   "mod": "2026-12-09",
+   "hash": "smyvxl"
+  },
+  {
    "id": "zelfstandigenaftrek-verder-omlaag-0",
    "t": "Zelfstandigenaftrek verder omlaag",
    "d": "2027-01-01",
@@ -486,6 +495,15 @@
    "ph": "vast",
    "mod": "2026-10-20",
    "hash": "ylv0i"
+  },
+  {
+   "id": "ernstige-misstanden-op-de-werkvloer-worden-strafbaar",
+   "t": "Ernstige misstanden op de werkvloer worden strafbaar",
+   "d": "2027-04-01",
+   "dn": "nog niet bekend",
+   "ph": "vast",
+   "mod": "2026-12-09",
+   "hash": "1k5zb47"
   },
   {
    "id": "uitzendbureaus-moeten-arbeidsmigranten-helpen-bij-brp-registratie",
@@ -756,15 +774,6 @@
    "ph": "plan",
    "mod": "2026-09-08",
    "hash": "1idz82p"
-  },
-  {
-   "id": "ernstige-misstanden-op-de-werkvloer-worden-strafbaar",
-   "t": "Ernstige misstanden op de werkvloer worden strafbaar",
-   "d": null,
-   "dn": "nog niet bekend",
-   "ph": "vast",
-   "mod": "2026-12-08",
-   "hash": "475dx0"
   },
   {
    "id": "faillissement-voorbereiden-wordt-makkelijker",
