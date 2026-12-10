@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09",
+ "at": "2026-12-10",
  "items": [
   {
    "id": "kilometerregistratie-voor-middelgrote-bedrijven-afgeschaft",
@@ -187,7 +187,7 @@
    "d": "2026-09-01",
    "dn": "",
    "ph": "ingegaan",
-   "mod": "2026-10-14",
+   "mod": "2026-12-10",
    "hash": "bsrzpt"
   },
   {
@@ -232,7 +232,7 @@
    "d": "2026-12-31",
    "dn": "nog niet bekend",
    "ph": "vast",
-   "mod": "2026-10-08",
+   "mod": "2026-12-10",
    "hash": "yo9vor"
   },
   {
@@ -241,7 +241,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "plan",
-   "mod": "2026-11-23",
+   "mod": "2026-12-10",
    "hash": "hnvb8t"
   },
   {
@@ -250,7 +250,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "plan",
-   "mod": "2026-11-23",
+   "mod": "2026-12-10",
    "hash": "1an5c8i"
   },
   {
@@ -259,7 +259,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "plan",
-   "mod": "2026-11-20",
+   "mod": "2026-12-10",
    "hash": "1lmt06w"
   },
   {
@@ -268,7 +268,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "plan",
-   "mod": "2026-11-24",
+   "mod": "2026-12-10",
    "hash": "19e0cq"
   },
   {
@@ -367,7 +367,7 @@
    "d": "2027-01-01",
    "dn": "nog niet bekend",
    "ph": "vast",
-   "mod": "2026-12-08",
+   "mod": "2026-12-10",
    "hash": "tfgtlk"
   },
   {
@@ -385,7 +385,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-09-15",
+   "mod": "2026-12-10",
    "hash": "1680v3r"
   },
   {
@@ -403,7 +403,7 @@
    "d": "2027-01-01",
    "dn": "nog niet bekend",
    "ph": "vast",
-   "mod": "2026-09-14",
+   "mod": "2026-12-10",
    "hash": "av09qa"
   },
   {
@@ -752,10 +752,10 @@
    "id": "bingo-mag-weer-op-plekken-met-alcoholvergunning",
    "t": "Bingo mag weer op plekken met alcoholvergunning",
    "d": null,
-   "dn": "in 2026",
+   "dn": "nog niet bekend",
    "ph": "plan",
-   "mod": "2026-09-08",
-   "hash": "d02lna"
+   "mod": "2026-12-10",
+   "hash": "1analm4"
   },
   {
    "id": "colportage-krijgt-verplichte-afkoelperiode-van-3-dagen",
@@ -869,10 +869,10 @@
    "id": "recht-op-reparatie-product-repareren-aantrekkelijker-voor-consumenten",
    "t": "Nieuwe EU-regels bevorderen reparatie van producten",
    "d": null,
-   "dn": "in 2026",
+   "dn": "nog niet bekend",
    "ph": "plan",
-   "mod": "2026-09-08",
-   "hash": "1cu1ytn"
+   "mod": "2026-12-10",
+   "hash": "m5yk4e"
   },
   {
    "id": "nieuwe-regels-beperken-winst-en-salarissen-kinderopvang",
