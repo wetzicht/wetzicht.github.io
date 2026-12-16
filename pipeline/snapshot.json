@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14",
+ "at": "2026-12-16",
  "items": [
   {
    "id": "kilometerregistratie-voor-middelgrote-bedrijven-afgeschaft",
@@ -70,7 +70,7 @@
    "d": "2026-07-01",
    "dn": "",
    "ph": "ingegaan",
-   "mod": "2026-09-23",
+   "mod": "2026-12-16",
    "hash": "h412ey"
   },
   {
@@ -106,7 +106,7 @@
    "d": "2026-07-01",
    "dn": "",
    "ph": "ingegaan",
-   "mod": "2026-08-07",
+   "mod": "2026-12-16",
    "hash": "15lmrv2"
   },
   {
@@ -223,7 +223,7 @@
    "d": "2026-12-30",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-08-19",
+   "mod": "2026-12-15",
    "hash": "1gq6j47"
   },
   {
@@ -367,7 +367,7 @@
    "d": "2027-01-01",
    "dn": "nog niet bekend",
    "ph": "vast",
-   "mod": "2026-12-10",
+   "mod": "2026-12-16",
    "hash": "tfgtlk"
   },
   {
@@ -558,6 +558,15 @@
    "ph": "plan",
    "mod": "2026-11-23",
    "hash": "1k6lcs6"
+  },
+  {
+   "id": "zware-elektrische-bakfietsen-krijgen-strengere-regels",
+   "t": "Zware elektrische bakfietsen krijgen strengere regels",
+   "d": "2027-09-01",
+   "dn": "",
+   "ph": "plan",
+   "mod": "2026-12-16",
+   "hash": "1uxg4kc"
   },
   {
    "id": "veilige-digitale-producten-verplicht-cra",
@@ -880,8 +889,8 @@
    "d": null,
    "dn": "nog niet bekend",
    "ph": "plan",
-   "mod": "2026-09-08",
-   "hash": "rvg46p"
+   "mod": "2026-12-16",
+   "hash": "1igf6cr"
   },
   {
    "id": "nieuwe-regels-voor-rijinstructeurs-en-rijexamens",
@@ -997,7 +1006,7 @@
    "d": null,
    "dn": "maart 2027",
    "ph": "vast",
-   "mod": "2026-12-11",
+   "mod": "2026-12-15",
    "hash": "byg271"
   },
   {
