@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16",
+ "at": "2026-12-17",
  "items": [
   {
    "id": "kilometerregistratie-voor-middelgrote-bedrijven-afgeschaft",
@@ -178,7 +178,7 @@
    "d": "2026-08-18",
    "dn": "",
    "ph": "ingegaan",
-   "mod": "2026-08-18",
+   "mod": "2026-12-16",
    "hash": "7xo0kx"
   },
   {
@@ -393,9 +393,9 @@
    "t": "Personeelskorting niet meer standaard belastingvrij",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "plan",
-   "mod": "2026-11-23",
-   "hash": "13ht2li"
+   "ph": "vast",
+   "mod": "2026-12-16",
+   "hash": "1pfd7uu"
   },
   {
    "id": "rechtspersonen-mogen-digitaal-vergaderen",
