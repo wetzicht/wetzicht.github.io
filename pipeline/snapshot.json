@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17",
+ "at": "2026-12-18",
  "items": [
   {
    "id": "kilometerregistratie-voor-middelgrote-bedrijven-afgeschaft",
@@ -232,7 +232,7 @@
    "d": "2026-12-31",
    "dn": "nog niet bekend",
    "ph": "vast",
-   "mod": "2026-12-10",
+   "mod": "2026-12-17",
    "hash": "yo9vor"
   },
   {
@@ -240,45 +240,45 @@
    "t": "Accijnskorting op benzine en diesel verlengd tot 2028",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "plan",
-   "mod": "2026-12-10",
-   "hash": "hnvb8t"
+   "ph": "vast",
+   "mod": "2026-12-17",
+   "hash": "1dkdkwn"
   },
   {
    "id": "alcoholaccijns-stijgt-jaarlijks-mee-met-inflatie",
    "t": "Alcoholaccijns gaat jaarlijks meestijgen met de inflatie",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "plan",
-   "mod": "2026-12-10",
-   "hash": "1an5c8i"
+   "ph": "vast",
+   "mod": "2026-12-17",
+   "hash": "1plxeqv"
   },
   {
    "id": "lagere-belasting-aandelenopties-startups-en-scale-ups",
    "t": "Belasting op aandelenopties start-ups en scale-ups daalt",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "plan",
-   "mod": "2026-12-10",
-   "hash": "1lmt06w"
+   "ph": "vast",
+   "mod": "2026-12-18",
+   "hash": "pls9sd"
   },
   {
    "id": "belasting-op-leidingwater-omhoog",
    "t": "Belasting op leidingwater (BoL) omhoog",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "plan",
-   "mod": "2026-12-10",
-   "hash": "19e0cq"
+   "ph": "vast",
+   "mod": "2026-12-17",
+   "hash": "1u2pjgf"
   },
   {
    "id": "afval-verwerken-wordt-duurder",
    "t": "Belastingen voor afvalverwerking veranderen",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "plan",
-   "mod": "2026-11-23",
-   "hash": "1sivxjw"
+   "ph": "vast",
+   "mod": "2026-12-17",
+   "hash": "2w1d5d"
   },
   {
    "id": "gezoete-alcoholvrije-dranken-met-vleugje-zuivel-worden-belast",
@@ -286,7 +286,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-10-12",
+   "mod": "2026-12-17",
    "hash": "bi4ket"
   },
   {
@@ -294,18 +294,18 @@
    "t": "Extra belasting op zakelijke benzine- en dieselauto’s voor werknemers",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "plan",
-   "mod": "2026-11-23",
-   "hash": "8qnsk8"
+   "ph": "vast",
+   "mod": "2026-12-17",
+   "hash": "whfnjq"
   },
   {
    "id": "geen-overdrachtsbelasting-als-woningcorporaties-daeb-woningen-overnemen",
    "t": "Geen overdrachtsbelasting als woningcorporaties DAEB-woningen overnemen",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "plan",
-   "mod": "2026-11-23",
-   "hash": "15zh6vv"
+   "ph": "vast",
+   "mod": "2026-12-17",
+   "hash": "3s67tc"
   },
   {
    "id": "grootverbruikers-betalen-belasting-over-al-het-drinkwater",
@@ -321,36 +321,45 @@
    "t": "Hoge tarief vliegbelasting stijgt minder hard",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "plan",
-   "mod": "2026-11-18",
-   "hash": "q129z5"
+   "ph": "vast",
+   "mod": "2026-12-17",
+   "hash": "1qcm68q"
   },
   {
    "id": "hogere-bijtelling-voor-oude-zakelijke-auto-youngtimer",
    "t": "Hogere bijtelling voor oude zakelijke auto (youngtimer)",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "plan",
-   "mod": "2026-11-23",
-   "hash": "1isby8s"
+   "ph": "vast",
+   "mod": "2026-12-17",
+   "hash": "2acbtd"
+  },
+  {
+   "id": "inkomstenbelasting-box2-verandert-2027",
+   "t": "Inkomstenbelasting bij aanmerkelijk belang (box 2) verandert",
+   "d": "2027-01-01",
+   "dn": "",
+   "ph": "vast",
+   "mod": "2026-12-17",
+   "hash": "v97zup"
   },
   {
    "id": "maximum-forfait-innovatiebox-gaat-omhoog-naar-eur-100000",
    "t": "Maximum forfait innovatiebox gaat omhoog naar € 100.000",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "plan",
-   "mod": "2026-11-23",
-   "hash": "bgucwl"
+   "ph": "vast",
+   "mod": "2026-12-17",
+   "hash": "zsmowa"
   },
   {
    "id": "meewerkaftrek-wordt-minder-en-verdwijnt-daarna",
    "t": "Meewerkaftrek wordt minder en verdwijnt daarna",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "plan",
-   "mod": "2026-11-23",
-   "hash": "nlf4ky"
+   "ph": "vast",
+   "mod": "2026-12-17",
+   "hash": "rldccn"
   },
   {
    "id": "minimumjeugdloon-vanaf-2027-omhoog",
@@ -375,9 +384,9 @@
    "t": "Nieuwe veiligehavenregels voor wereldwijde minimumbelasting",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "plan",
-   "mod": "2026-11-23",
-   "hash": "2eccrl"
+   "ph": "vast",
+   "mod": "2026-12-17",
+   "hash": "s6oeqe"
   },
   {
    "id": "overgebleven-recht-op-loonkostenvoordeel-gaat-over-op-nieuwe-werkgever",
@@ -394,8 +403,8 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-12-16",
-   "hash": "1pfd7uu"
+   "mod": "2026-12-17",
+   "hash": "1xcz2w1"
   },
   {
    "id": "rechtspersonen-mogen-digitaal-vergaderen",
@@ -403,7 +412,7 @@
    "d": "2027-01-01",
    "dn": "nog niet bekend",
    "ph": "vast",
-   "mod": "2026-12-10",
+   "mod": "2026-12-17",
    "hash": "av09qa"
   },
   {
@@ -420,18 +429,18 @@
    "t": "Stakingsaftrek wordt minder en verdwijnt daarna",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "plan",
-   "mod": "2026-11-23",
-   "hash": "bdy484"
+   "ph": "vast",
+   "mod": "2026-12-17",
+   "hash": "1v7b4ex"
   },
   {
    "id": "startersaftrek-gaat-omlaag-en-verdwijnt",
    "t": "Startersaftrek gaat omlaag en verdwijnt",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "plan",
-   "mod": "2026-11-23",
-   "hash": "2y1dc8"
+   "ph": "vast",
+   "mod": "2026-12-17",
+   "hash": "mwqntp"
   },
   {
    "id": "vapes-en-sigaren-krijgen-neutrale-verpakking",
@@ -448,7 +457,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-10-01",
+   "mod": "2026-12-17",
    "hash": "1byure8"
   },
   {
@@ -456,18 +465,9 @@
    "t": "Verlaging algemeen woningtarief overdrachtsbelasting van 8% naar 7%",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "plan",
-   "mod": "2026-11-23",
-   "hash": "6wxjtl"
-  },
-  {
-   "id": "werkgevers-moeten-loonverschillen-tussen-mannen-en-vrouwen-tegengaan",
-   "t": "Werkgevers moeten loonverschillen tussen mannen en vrouwen tegengaan",
-   "d": "2027-01-01",
-   "dn": "nog niet bekend",
-   "ph": "plan",
-   "mod": "2026-10-15",
-   "hash": "1y4lp5w"
+   "ph": "vast",
+   "mod": "2026-12-17",
+   "hash": "p9qmtq"
   },
   {
    "id": "wettelijk-minimumloon-gaat-omhoog-op-1-januari-2027",
@@ -484,7 +484,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-09-17",
+   "mod": "2026-12-17",
    "hash": "1swu7v9"
   },
   {
@@ -511,7 +511,7 @@
    "d": "2027-04-01",
    "dn": "nog niet bekend",
    "ph": "vast",
-   "mod": "2026-12-08",
+   "mod": "2026-12-17",
    "hash": "6kyp6f"
   },
   {
@@ -558,6 +558,15 @@
    "ph": "plan",
    "mod": "2026-11-23",
    "hash": "1k6lcs6"
+  },
+  {
+   "id": "werkgevers-moeten-loonverschillen-tussen-mannen-en-vrouwen-tegengaan",
+   "t": "Werkgevers moeten loonverschillen tussen mannen en vrouwen tegengaan",
+   "d": "2027-07-01",
+   "dn": "nog niet bekend",
+   "ph": "plan",
+   "mod": "2026-12-17",
+   "hash": "4pbnfu"
   },
   {
    "id": "zware-elektrische-bakfietsen-krijgen-strengere-regels",
