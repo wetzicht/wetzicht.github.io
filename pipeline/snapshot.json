@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18",
+ "at": "2026-12-19",
  "items": [
   {
    "id": "kilometerregistratie-voor-middelgrote-bedrijven-afgeschaft",
@@ -9,33 +9,6 @@
    "ph": "ingegaan",
    "mod": "2026-11-26",
    "hash": "199o2et"
-  },
-  {
-   "id": "cryptoaanbieders-moeten-gegevens-delen-met-belastingdienst",
-   "t": "Cryptoaanbieders moeten gegevens delen met Belastingdienst",
-   "d": "2026-04-10",
-   "dn": "nog niet bekend",
-   "ph": "ingegaan",
-   "mod": "2026-06-18",
-   "hash": "lvaof5"
-  },
-  {
-   "id": "toegang-tot-werk-voor-asielzoekers-verandert",
-   "t": "Toegang tot werk voor asielzoekers is veranderd",
-   "d": "2026-06-12",
-   "dn": "",
-   "ph": "ingegaan",
-   "mod": "2026-07-09",
-   "hash": "qq3s6o"
-  },
-  {
-   "id": "webshops-moeten-een-herroepingsknop-hebben",
-   "t": "Webshops moeten een herroepingsknop hebben",
-   "d": "2026-06-25",
-   "dn": "",
-   "ph": "ingegaan",
-   "mod": "2026-10-13",
-   "hash": "f5a2cu"
   },
   {
    "id": "bedrijfsvoertuigen-betalen-tijdelijk-minder-wegenbelasting",
@@ -178,7 +151,7 @@
    "d": "2026-08-18",
    "dn": "",
    "ph": "ingegaan",
-   "mod": "2026-12-16",
+   "mod": "2026-12-18",
    "hash": "7xo0kx"
   },
   {
@@ -232,7 +205,7 @@
    "d": "2026-12-31",
    "dn": "nog niet bekend",
    "ph": "vast",
-   "mod": "2026-12-17",
+   "mod": "2026-12-18",
    "hash": "yo9vor"
   },
   {
@@ -403,8 +376,8 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-12-17",
-   "hash": "1xcz2w1"
+   "mod": "2026-12-18",
+   "hash": "1hykmkt"
   },
   {
    "id": "rechtspersonen-mogen-digitaal-vergaderen",
@@ -556,7 +529,7 @@
    "d": "2027-07-01",
    "dn": "nog niet bekend",
    "ph": "plan",
-   "mod": "2026-11-23",
+   "mod": "2026-12-18",
    "hash": "1k6lcs6"
   },
   {
@@ -774,6 +747,15 @@
    "ph": "plan",
    "mod": "2026-12-10",
    "hash": "1analm4"
+  },
+  {
+   "id": "btw-aangifte-corrigeren-wordt-makkelijker",
+   "t": "Btw-aangifte corrigeren wordt makkelijker",
+   "d": null,
+   "dn": "nog niet bekend",
+   "ph": "plan",
+   "mod": "2026-12-18",
+   "hash": "1sjd6jk"
   },
   {
    "id": "colportage-krijgt-verplichte-afkoelperiode-van-3-dagen",
