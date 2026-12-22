@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21",
+ "at": "2026-12-22",
  "items": [
   {
    "id": "kilometerregistratie-voor-middelgrote-bedrijven-afgeschaft",
@@ -205,8 +205,8 @@
    "d": "2026-12-31",
    "dn": "nog niet bekend",
    "ph": "vast",
-   "mod": "2026-12-18",
-   "hash": "yo9vor"
+   "mod": "2026-12-21",
+   "hash": "6vfori"
   },
   {
    "id": "accijnskorting-op-benzine-en-diesel-verlengd-tot-2028",
@@ -223,7 +223,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-12-17",
+   "mod": "2026-12-21",
    "hash": "1plxeqv"
   },
   {
@@ -232,7 +232,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-12-18",
+   "mod": "2026-12-21",
    "hash": "pls9sd"
   },
   {
@@ -241,7 +241,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-12-17",
+   "mod": "2026-12-21",
    "hash": "1u2pjgf"
   },
   {
@@ -295,7 +295,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-12-17",
+   "mod": "2026-12-21",
    "hash": "1qcm68q"
   },
   {
@@ -313,7 +313,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-12-17",
+   "mod": "2026-12-21",
    "hash": "v97zup"
   },
   {
@@ -331,7 +331,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-12-17",
+   "mod": "2026-12-21",
    "hash": "rldccn"
   },
   {
@@ -358,7 +358,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-12-17",
+   "mod": "2026-12-21",
    "hash": "s6oeqe"
   },
   {
@@ -376,7 +376,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-12-18",
+   "mod": "2026-12-21",
    "hash": "1hykmkt"
   },
   {
@@ -412,7 +412,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-12-17",
+   "mod": "2026-12-21",
    "hash": "mwqntp"
   },
   {
@@ -439,7 +439,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-12-17",
+   "mod": "2026-12-21",
    "hash": "p9qmtq"
   },
   {
@@ -457,7 +457,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-12-17",
+   "mod": "2026-12-21",
    "hash": "1swu7v9"
   },
   {
@@ -468,6 +468,15 @@
    "ph": "vast",
    "mod": "2026-10-20",
    "hash": "ylv0i"
+  },
+  {
+   "id": "vergunning-verplicht-voor-bedrijven-die-asbest-verwijderen",
+   "t": "Vergunning wordt verplicht voor bedrijven die asbest verwijderen",
+   "d": "2027-03-31",
+   "dn": "maart 2027",
+   "ph": "vast",
+   "mod": "2026-12-21",
+   "hash": "162njgy"
   },
   {
    "id": "ernstige-misstanden-op-de-werkvloer-worden-strafbaar",
@@ -574,7 +583,7 @@
    "d": "2028-01-01",
    "dn": "nog niet bekend",
    "ph": "plan",
-   "mod": "2026-11-05",
+   "mod": "2026-12-21",
    "hash": "plu0su"
   },
   {
@@ -851,10 +860,10 @@
    "id": "meerprijs-wegwerpbekers-en-bakjes-verdwijnt",
    "t": "Meerprijs wegwerpbekers en -bakjes verdwijnt",
    "d": null,
-   "dn": "in 2027",
+   "dn": "nog niet bekend",
    "ph": "plan",
-   "mod": "2026-09-30",
-   "hash": "vfcid8"
+   "mod": "2026-12-21",
+   "hash": "1v7okxj"
   },
   {
    "id": "minder-verkooppunten-tabaksproducten",
@@ -952,8 +961,8 @@
    "d": null,
    "dn": "nog niet bekend",
    "ph": "plan",
-   "mod": "2026-11-23",
-   "hash": "porj0"
+   "mod": "2026-12-21",
+   "hash": "13i23cw"
   },
   {
    "id": "regels-voor-kennismigranten-veranderen",
@@ -990,15 +999,6 @@
    "ph": "vast",
    "mod": "2026-08-28",
    "hash": "1vwl3v8"
-  },
-  {
-   "id": "vergunning-verplicht-voor-bedrijven-die-asbest-verwijderen",
-   "t": "Vergunning wordt verplicht voor bedrijven die asbest verwijderen",
-   "d": null,
-   "dn": "maart 2027",
-   "ph": "vast",
-   "mod": "2026-12-15",
-   "hash": "byg271"
   },
   {
    "id": "verplicht-bijmengen-biobrandstof-binnenvaart",
