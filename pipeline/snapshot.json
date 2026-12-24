@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23",
+ "at": "2026-12-24",
  "items": [
   {
    "id": "kilometerregistratie-voor-middelgrote-bedrijven-afgeschaft",
@@ -200,15 +200,6 @@
    "hash": "1gq6j47"
   },
   {
-   "id": "laag-uurtarief-van-zzper-kan-leiden-tot-arbeidsovereenkomst",
-   "t": "Laag uurtarief van zzp'er kan leiden tot arbeidsovereenkomst",
-   "d": "2026-12-31",
-   "dn": "nog niet bekend",
-   "ph": "vast",
-   "mod": "2026-12-21",
-   "hash": "6vfori"
-  },
-  {
    "id": "accijnskorting-op-benzine-en-diesel-verlengd-tot-2028",
    "t": "Accijnskorting op benzine en diesel verlengd tot 2028",
    "d": "2027-01-01",
@@ -315,6 +306,15 @@
    "ph": "vast",
    "mod": "2026-12-21",
    "hash": "v97zup"
+  },
+  {
+   "id": "laag-uurtarief-van-zzper-kan-leiden-tot-arbeidsovereenkomst",
+   "t": "Laag uurtarief van zzp'er kan leiden tot arbeidsovereenkomst",
+   "d": "2027-01-01",
+   "dn": "nog niet bekend",
+   "ph": "vast",
+   "mod": "2026-12-23",
+   "hash": "tw2vfe"
   },
   {
    "id": "maximum-forfait-innovatiebox-gaat-omhoog-naar-eur-100000",
@@ -1006,8 +1006,8 @@
    "d": null,
    "dn": "nog niet bekend",
    "ph": "onbekend",
-   "mod": "2026-11-16",
-   "hash": "18kv3pc"
+   "mod": "",
+   "hash": "1jyidsm"
   },
   {
    "id": "vereenvoudiging-verschil-maatschap-en-vof-gaat-verdwijnen",
