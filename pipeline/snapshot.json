@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24",
+ "at": "2026-12-25",
  "items": [
   {
    "id": "kilometerregistratie-voor-middelgrote-bedrijven-afgeschaft",
@@ -223,7 +223,7 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-12-21",
+   "mod": "2026-12-24",
    "hash": "pls9sd"
   },
   {
@@ -430,8 +430,8 @@
    "d": "2027-01-01",
    "dn": "",
    "ph": "vast",
-   "mod": "2026-12-17",
-   "hash": "1byure8"
+   "mod": "2026-12-24",
+   "hash": "17gat8x"
   },
   {
    "id": "verlaging-algemeen-woningtarief-overdrachtsbelasting",
@@ -628,7 +628,7 @@
    "d": "2028-01-01",
    "dn": "",
    "ph": "plan",
-   "mod": "2026-11-23",
+   "mod": "2026-12-24",
    "hash": "1m9glvg"
   },
   {
@@ -999,15 +999,6 @@
    "ph": "vast",
    "mod": "2026-08-28",
    "hash": "1vwl3v8"
-  },
-  {
-   "id": "verplicht-bijmengen-biobrandstof-binnenvaart",
-   "t": "Verplicht bijmengen biobrandstof binnenvaart",
-   "d": null,
-   "dn": "nog niet bekend",
-   "ph": "onbekend",
-   "mod": "",
-   "hash": "1jyidsm"
   },
   {
    "id": "vereenvoudiging-verschil-maatschap-en-vof-gaat-verdwijnen",
