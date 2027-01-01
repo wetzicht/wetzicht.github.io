@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31",
+ "at": "2027-01-01",
  "items": [
   {
    "id": "kilometerregistratie-voor-middelgrote-bedrijven-afgeschaft",
@@ -195,261 +195,234 @@
    "t": "Accijnskorting op benzine en diesel verlengd tot 2028",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-17",
-   "hash": "1dkdkwn"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "1444xt6"
   },
   {
    "id": "alcoholaccijns-stijgt-jaarlijks-mee-met-inflatie",
    "t": "Alcoholaccijns gaat jaarlijks meestijgen met de inflatie",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-21",
-   "hash": "1plxeqv"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "1dyouim"
   },
   {
    "id": "lagere-belasting-aandelenopties-startups-en-scale-ups",
    "t": "Belasting op aandelenopties start-ups en scale-ups daalt",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-29",
-   "hash": "pls9sd"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "dn2sk8"
   },
   {
    "id": "belasting-op-leidingwater-omhoog",
    "t": "Belasting op leidingwater (BoL) omhoog",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-21",
-   "hash": "1u2pjgf"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "g365hl"
   },
   {
    "id": "afval-verwerken-wordt-duurder",
    "t": "Belastingen voor afvalverwerking veranderen",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-17",
-   "hash": "2w1d5d"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "8hn1yp"
   },
   {
    "id": "gezoete-alcoholvrije-dranken-met-vleugje-zuivel-worden-belast",
    "t": "Dranken met vleugje zuivel en gezoete alcoholvrije dranken worden belast",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-17",
-   "hash": "bi4ket"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "d4tk5c"
   },
   {
    "id": "extra-belasting-op-uitstotende-leaseautos",
    "t": "Extra belasting op zakelijke benzine- en dieselauto’s voor werknemers",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-17",
-   "hash": "whfnjq"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "215lx3"
   },
   {
    "id": "geen-overdrachtsbelasting-als-woningcorporaties-daeb-woningen-overnemen",
    "t": "Geen overdrachtsbelasting als woningcorporaties DAEB-woningen overnemen",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-17",
-   "hash": "3s67tc"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "1l2m613"
   },
   {
    "id": "grootverbruikers-betalen-belasting-over-al-het-drinkwater",
    "t": "Grootverbruikers betalen belasting over al het drinkwater",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-09-15",
-   "hash": "emqvek"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "lctxdc"
   },
   {
    "id": "hoge-tarief-vliegbelasting-stijgt-minder-hard",
    "t": "Hoge tarief vliegbelasting stijgt minder hard",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-21",
-   "hash": "1qcm68q"
-  },
-  {
-   "id": "hogere-bijtelling-voor-oude-zakelijke-auto-youngtimer",
-   "t": "Hogere bijtelling voor oude zakelijke auto (youngtimer)",
-   "d": "2027-01-01",
-   "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-17",
-   "hash": "2acbtd"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "pssv7i"
   },
   {
    "id": "inkomstenbelasting-box2-verandert-2027",
    "t": "Inkomstenbelasting bij aanmerkelijk belang (box 2) verandert",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-21",
-   "hash": "v97zup"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "ozkkqc"
   },
   {
    "id": "laag-uurtarief-van-zzper-kan-leiden-tot-arbeidsovereenkomst",
    "t": "Laag uurtarief van zzp'er kan leiden tot arbeidsovereenkomst",
    "d": "2027-01-01",
    "dn": "nog niet bekend",
-   "ph": "vast",
-   "mod": "2026-12-23",
-   "hash": "tw2vfe"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "1uhpd8q"
   },
   {
    "id": "maximum-forfait-innovatiebox-gaat-omhoog-naar-eur-100000",
-   "t": "Maximum forfait innovatiebox gaat omhoog naar € 100.000",
+   "t": "Maximum forfait innovatiebox is € 100.000",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-17",
-   "hash": "zsmowa"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "xbe0v3"
   },
   {
    "id": "meewerkaftrek-wordt-minder-en-verdwijnt-daarna",
-   "t": "Meewerkaftrek wordt minder en verdwijnt daarna",
+   "t": "Meewerkaftrek is verlaagd en gaat verdwijnen",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-21",
-   "hash": "rldccn"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "1ljstvm"
   },
   {
    "id": "minimumjeugdloon-vanaf-2027-omhoog",
-   "t": "Minimumjeugdloon vanaf 2027 omhoog",
+   "t": "Minimumjeugdloon verhoogd per 1 januari 2027",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-09-25",
-   "hash": "1ys6368"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "7veo7o"
   },
   {
    "id": "uitzendbureaus-moeten-gecertificeerd-zijn",
    "t": "Nieuwe regels voor bedrijven die personeel in- of uitlenen (Wtta)",
    "d": "2027-01-01",
    "dn": "nog niet bekend",
-   "ph": "vast",
-   "mod": "2026-12-16",
-   "hash": "tfgtlk"
+   "ph": "ingegaan",
+   "mod": "2027-01-01",
+   "hash": "epeyi3"
   },
   {
    "id": "nieuwe-veiligehavenregels-voor-wereldwijde-minimumbelasting",
    "t": "Nieuwe veiligehavenregels voor wereldwijde minimumbelasting",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-21",
-   "hash": "s6oeqe"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "tufj7e"
   },
   {
    "id": "overgebleven-recht-op-loonkostenvoordeel-gaat-over-op-nieuwe-werkgever",
    "t": "Overgebleven recht op loonkostenvoordeel gaat over op nieuwe werkgever",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-10",
-   "hash": "1680v3r"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "dclo4u"
   },
   {
    "id": "personeelskorting-niet-meer-standaard-belastingvrij",
    "t": "Personeelskorting niet meer standaard belastingvrij",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-21",
-   "hash": "1hykmkt"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "17d4nj9"
   },
   {
    "id": "rechtspersonen-mogen-digitaal-vergaderen",
    "t": "Rechtspersonen mogen digitaal vergaderen",
    "d": "2027-01-01",
    "dn": "nog niet bekend",
-   "ph": "vast",
-   "mod": "2026-12-17",
-   "hash": "av09qa"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "1gikezn"
   },
   {
    "id": "afschaffen-salderingsregeling-vanaf-2027",
-   "t": "Salderingsregeling zonnepanelen stopt vanaf 2027",
+   "t": "Salderingsregeling zonnepanelen gestopt",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-11-24",
-   "hash": "whwqjw"
-  },
-  {
-   "id": "stakingsaftrek-wordt-minder-en-verdwijnt-daarna",
-   "t": "Stakingsaftrek wordt minder en verdwijnt daarna",
-   "d": "2027-01-01",
-   "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-17",
-   "hash": "1v7b4ex"
-  },
-  {
-   "id": "startersaftrek-gaat-omlaag-en-verdwijnt",
-   "t": "Startersaftrek gaat omlaag en verdwijnt",
-   "d": "2027-01-01",
-   "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-21",
-   "hash": "mwqntp"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "10rar66"
   },
   {
    "id": "vapes-en-sigaren-krijgen-neutrale-verpakking",
    "t": "Vapes en sigaren krijgen neutrale verpakking",
    "d": "2027-01-01",
    "dn": "nog niet bekend",
-   "ph": "vast",
-   "mod": "2026-12-22",
-   "hash": "1rv94ov"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "ztujif"
   },
   {
    "id": "vergoeding-30-procent-regeling-expats-wordt-27-procent",
    "t": "Vergoeding 30%-regeling expats wordt 27%",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-29",
-   "hash": "17gat8x"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "ehzhbz"
   },
   {
    "id": "verlaging-algemeen-woningtarief-overdrachtsbelasting",
    "t": "Verlaging algemeen woningtarief overdrachtsbelasting van 8% naar 7%",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-21",
-   "hash": "p9qmtq"
+   "ph": "ingegaan",
+   "mod": "2027-01-01",
+   "hash": "1r4ot43"
   },
   {
    "id": "wettelijk-minimumloon-gaat-omhoog-op-1-januari-2027",
-   "t": "Wettelijk minimumloon gaat omhoog op 1 januari 2027",
+   "t": "Wettelijk minimumloon verhoogd per 1 januari 2027",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-09",
-   "hash": "smyvxl"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "npb0ol"
   },
   {
    "id": "zelfstandigenaftrek-verder-omlaag-0",
    "t": "Zelfstandigenaftrek verder omlaag",
    "d": "2027-01-01",
    "dn": "",
-   "ph": "vast",
-   "mod": "2026-12-21",
-   "hash": "1swu7v9"
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "1cz0ggc"
   },
   {
    "id": "digitaal-productpaspoort-dpp-voor-batterijen-en-accus-verplicht",
@@ -623,6 +596,15 @@
    "hash": "1k75jyz"
   },
   {
+   "id": "hogere-bijtelling-voor-oude-zakelijke-auto-youngtimer",
+   "t": "Hogere bijtelling voor oude zakelijke auto (youngtimer)",
+   "d": "2028-01-01",
+   "dn": "",
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "13eqpoe"
+  },
+  {
    "id": "kleine-brouwerijen-gaan-meer-accijns-betalen",
    "t": "Kleine brouwerijen gaan meer accijns betalen",
    "d": "2028-01-01",
@@ -666,6 +648,15 @@
    "ph": "vast",
    "mod": "2026-09-17",
    "hash": "9xovbd"
+  },
+  {
+   "id": "startersaftrek-gaat-omlaag-en-verdwijnt",
+   "t": "Startersaftrek gaat omlaag en verdwijnt",
+   "d": "2028-01-01",
+   "dn": "",
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "1rndia"
   },
   {
    "id": "taxis-krijgen-nieuw-verplicht-registratiesysteem",
@@ -729,6 +720,15 @@
    "ph": "plan",
    "mod": "2026-11-23",
    "hash": "1hnzylc"
+  },
+  {
+   "id": "stakingsaftrek-wordt-minder-en-verdwijnt-daarna",
+   "t": "Stakingsaftrek wordt minder en verdwijnt daarna",
+   "d": "2030-01-01",
+   "dn": "",
+   "ph": "ingegaan",
+   "mod": "2026-12-31",
+   "hash": "f2z1j3"
   },
   {
    "id": "e-factuur-verplicht-bij-transactie-tussen-ondernemers",
@@ -997,8 +997,8 @@
    "d": null,
    "dn": "Stapsgewijs: op 1 januari 2026, 1 januari 2027 en 1 januari 2028",
    "ph": "vast",
-   "mod": "2026-08-28",
-   "hash": "1vwl3v8"
+   "mod": "2026-12-31",
+   "hash": "x567mu"
   },
   {
    "id": "vereenvoudiging-verschil-maatschap-en-vof-gaat-verdwijnen",
